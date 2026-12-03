@@ -6,6 +6,7 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.http.HttpStatus;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 import org.testcontainers.junit.jupiter.Container;
@@ -49,7 +50,7 @@ class CarIntegrationTest {
                 .contentType(ContentType.JSON)
                 .get("/cars/{name}", "BMW")
                 .then()
-                .statusCode(org.apache.http.HttpStatus.SC_OK)
+                .statusCode(HttpStatus.OK.value())
                 .contentType(ContentType.JSON)
                 .assertThat()
                 .body("name", equalTo("BMW"))
