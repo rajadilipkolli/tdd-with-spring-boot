@@ -17,6 +17,6 @@ public class ContainersConfig {
     @ServiceConnection
     @Bean
     MongoDBContainer mongoDBContainer() {
-        return new MongoDBContainer(DockerImageName.parse("mongo").withTag("8.3.11")).withSharding();
+        return new MongoDBContainer(DockerImageName.parse("mongo").withTag("9.0.8")).withSharding();
     }
 }
