@@ -19,6 +19,7 @@
 
     <properties>
         <java.version>21</java.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
         <wiremock.version>3.0.0-beta-10</wiremock.version>
     </properties>
 
@@ -56,14 +57,16 @@
 		<dependency>
 			<groupId>io.rest-assured</groupId>
 			<artifactId>rest-assured</artifactId>
-			<version>7.0.0</version>
+			<version>${rest-assured.version}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>org.glassfish.jaxb</groupId>
-			<artifactId>jaxb-runtime</artifactId>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>json-path-gpath</artifactId>
+			<version>${rest-assured.version}</version>
 			<scope>test</scope>
 		</dependency>
+		<dependency>
         <dependency>
             <groupId>org.wiremock</groupId>
             <artifactId>wiremock</artifactId>
